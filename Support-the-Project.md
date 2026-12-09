@@ -2,7 +2,6 @@
 
 Ority Launcher is free. If you like it, you can support development:
 
-- Indonesia: https://sociabuzz.com/itzmeraxz/tribe
-- International: https://ko-fi.com/natanezra
+- https://sociabuzz.com/natzxdev/give (works for everyone, including international supporters)
 
 Reporting bugs, sharing the project and writing wiki pages help too.

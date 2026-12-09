@@ -27,6 +27,14 @@ The APK is written to `OrityLauncher/build/outputs/apk/`.
 
 Namespace and application id: `com.natzxdev.oritylauncher`.
 
+## Microsoft login
+
+Microsoft sign-in needs an OAuth client ID. Builds made without one show a clear "not set up" message, and the other account types keep working.
+
+1. In the Microsoft Entra admin center, register an app for **personal Microsoft accounts** and enable **Allow public client flows**.
+2. Request approval for the app from Mojang (the "Minecraft app ID review" form). Without it the sign-in fails at the Minecraft step.
+3. Provide the client ID as the GitHub Actions secret `OAUTH_CLIENT_ID`, or put it in a local `.oauth_client_id.txt` file (ignored by git) for local builds.
+
 ## Signing a release
 
 Without signing secrets, release builds are signed with the standard Android debug key. That is fine for testing, not for distribution. To sign a real release, set these environment variables and keep the keystore out of git:

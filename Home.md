@@ -20,6 +20,8 @@ Ority Launcher is a light and beautiful Minecraft: Java Edition launcher for And
 - [Credits and License](Credits-and-License)
 - [Bahasa Indonesia](Bahasa-Indonesia)
 
+Website: https://ority.site
+
 Source code and releases: https://github.com/Natzxdev/Ority-Launcher
 
 > Ority Launcher is an unofficial community project. It is not affiliated with or endorsed by Mojang or Microsoft. Minecraft is a trademark of Mojang AB. You need your own copy of Minecraft: Java Edition for online play.

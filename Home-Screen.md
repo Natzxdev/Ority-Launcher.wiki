@@ -6,28 +6,18 @@ The home screen is built from a few simple parts.
 
 A slim rail on the left with icons only: **Home**, **Download**, **Files**, **Recordings**, **Multiplayer** and **Settings**. The active item is marked with your gradient. Tap the logo at the top to go back home.
 
-## Picture panel
+## Account
 
-Tap the panel to choose an image from your gallery. After you pick one, tap the panel again to:
+A small pill at the top left shows your avatar and name. Tap it to switch or add an account.
 
-- **Change** the image
-- **Remove** it
-- Set its **opacity** with the slider (75% by default)
+## Latest log and About
 
-The picture is copied into the launcher's own storage, so it keeps working even if you move or delete the original.
+At the top right, the **Latest log** button opens the full log of the selected game version, and the **(i)** button opens the About page. About has a side menu: **Overview**, **What's new** (the changelog, bundled with the app so it works offline), **Libraries** and **GPL-3.0**.
 
-## Latest game log
+## Launch
 
-Shows the end of the latest log of the selected game version and follows it while the game runs. Tap it to open the full log. Errors and warnings are colored.
-
-## Changelog
-
-Right below the log. It is bundled with the app, so it works offline.
-
-## Launch and account
-
-On the right: your account, the selected game version and the **Launch** button.
+At the bottom right: the selected game version (icon, name, game version and loader). Tap it to manage versions, or long-press for a quick list. Below it are the version settings gear and the wide **Launch** button.
 
 ## Wallpaper
 
-A default wallpaper is installed on first launch. Change it any time in **Settings > Launcher**. If you remove it, it is not added back.
+A default wallpaper is installed on first launch. Change it any time in **Settings > Launcher > Launcher Background**. If you remove it, it is not added back.

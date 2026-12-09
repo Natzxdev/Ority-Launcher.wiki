@@ -20,9 +20,9 @@ Android rejects updates signed with a different key. Install the official releas
 
 Turn off liquid glass in **Settings > Launcher**, or raise the background elements transparency value, or pick a darker image.
 
-## The picture panel is empty
+## The wallpaper did not change
 
-Tap it and choose an image. If you removed the image, the panel stays empty until you pick a new one.
+Pick the image again in **Settings > Launcher > Launcher Background**. If an error message appears, the file is not a valid image or video and your current wallpaper is kept.
 
 ## Reporting a bug
 

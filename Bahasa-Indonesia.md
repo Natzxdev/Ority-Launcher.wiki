@@ -15,7 +15,7 @@ Android 8.0 (API 26) atau lebih baru. Unduh hanya dari halaman Releases resmi.
 
 - Menu samping ikon, tema gradien (Biru bawaan, Pink, Ungu, Hijau, Kuning, atau tiga warnamu sendiri)
 - Mode liquid glass tanpa blur
-- Beranda: panel gambar dari galeri (transparansi bisa diatur), log game terbaru, dan changelog
+- Beranda: pil akun, tombol Latest log, tombol Tentang (changelog ada di sana), dan panel Launch
 - Kategori pengaturan sebagai tab di atas
 - Menu game yang rapi: kontrol di kiri, menu game di kanan
 
@@ -27,5 +27,5 @@ Android 8.0 (API 26) atau lebih baru. Unduh hanya dari halaman Releases resmi.
 
 ## Server dan dukungan
 
-- Server Ority: `ority.xyz` port `19244`, website https://web.ority.xyz
-- Donasi (Indonesia): https://sociabuzz.com/itzmeraxz/tribe
+- Server Ority: `ority.xyz` port `19244`, website https://ority.site
+- Donasi: https://sociabuzz.com/natzxdev/give
