@@ -29,7 +29,7 @@ Namespace and application id: `com.natzxdev.oritylauncher`.
 
 ## Microsoft login
 
-Microsoft sign-in needs an OAuth client ID. Builds made without one show a clear "not set up" message, and the other account types keep working.
+Microsoft sign-in is supported and works in the official releases. If you build the launcher yourself, you need your own OAuth client ID (other account types work without it).
 
 1. In the Microsoft Entra admin center, register an app for **personal Microsoft accounts** and enable **Allow public client flows**.
 2. Request approval for the app from Mojang (the "Minecraft app ID review" form). Without it the sign-in fails at the Minecraft step.
