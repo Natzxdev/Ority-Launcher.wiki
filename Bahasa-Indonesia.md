@@ -27,5 +27,5 @@ Android 8.0 (API 26) atau lebih baru. Unduh hanya dari halaman Releases resmi.
 
 ## Server dan dukungan
 
-- Server Ority: `ority.xyz` port `19244`, website https://ority.site
+- Server Ority: `ority.xyz` port `19244`, website https://server.ority.site
 - Donasi: https://sociabuzz.com/natzxdev/give
