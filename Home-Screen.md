@@ -1,23 +1,31 @@
 # Home Screen
 
-The home screen is built from a few simple parts.
+The home screen keeps your wallpaper in front and puts only what you need on top of it.
 
 ## Side rail
 
 A slim rail on the left with icons only: **Home**, **Download**, **Files**, **Recordings**, **Multiplayer** and **Settings**. The active item is marked with your gradient. Tap the logo at the top to go back home.
 
-## Account
+## Account pill (top left)
 
-A small pill at the top left shows your avatar and name. Tap it to switch or add an account.
+Shows your face and name. Tap it to switch account or open account management. With no account it shows **Add account**.
 
-## Latest log and About
+## Latest log and About (top right)
 
-At the top right, the **Latest log** button opens the full log of the selected game version, and the **(i)** button opens the About page. About has a side menu: **Overview**, **What's new** (the changelog, bundled with the app so it works offline), **Libraries** and **GPL-3.0**.
+- **Latest log** opens the log of the selected game version. If the game has not run yet, it tells you there is no log.
+- The **info button** opens the About page.
 
-## Launch
+## Active instance (bottom right)
 
-At the bottom right: the selected game version (icon, name, game version and loader). Tap it to manage versions, or long-press for a quick list. Below it are the version settings gear and the wide **Launch** button.
+- The selected version name in big type, with its game version and loader below it
+- **Tap** the name to open version management, **long press** it for a quick version list
+- The **gear** opens the settings of that version
+- The wide **Launch** button starts the game
+
+## About page
+
+A side menu with **Summary**, **What's new** (the changelog, works offline), **Libraries** and **GPL-3.0**.
 
 ## Wallpaper
 
-A default wallpaper is installed on first launch. Change it any time in **Settings > Launcher > Launcher Background**. If you remove it, it is not added back.
+A default wallpaper is installed on first launch. Change it any time in **Settings > Launcher**. If you remove it, it is not added back.

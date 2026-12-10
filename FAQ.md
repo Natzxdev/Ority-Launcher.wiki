@@ -25,7 +25,7 @@ Yes: five presets plus a custom three-color gradient in **Settings > Launcher**.
 By design. Blur is expensive on phones, and a sharp wallpaper looks better.
 
 **Can I use my own wallpaper?**
-Yes. Go to **Settings > Launcher > Launcher Background** and pick an image or video from your gallery.
+Yes. Open **Settings > Launcher > Launcher Background** and pick an image or a video from your phone.
 
 **How do I report a bug or suggest something?**
 Open an [issue](https://github.com/Natzxdev/Ority-Launcher/issues).

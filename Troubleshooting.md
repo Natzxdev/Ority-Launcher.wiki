@@ -20,9 +20,13 @@ Android rejects updates signed with a different key. Install the official releas
 
 Turn off liquid glass in **Settings > Launcher**, or raise the background elements transparency value, or pick a darker image.
 
-## The wallpaper did not change
+## The wallpaper does not change
 
-Pick the image again in **Settings > Launcher > Launcher Background**. If an error message appears, the file is not a valid image or video and your current wallpaper is kept.
+Pick the image again in **Settings > Launcher > Launcher Background**. If it still shows the old one, send an issue with your launcher version.
+
+## CurseForge search fails
+
+Official CurseForge needs an API key that is added when the app is built. If your build has none, the search says so and Modrinth keeps working.
 
 ## Reporting a bug
 
