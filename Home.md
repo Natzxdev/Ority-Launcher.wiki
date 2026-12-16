@@ -15,7 +15,6 @@ Ority Launcher is a light and beautiful Minecraft: Java Edition launcher for And
 ## Project
 
 - [Building from Source](Building-from-Source)
-- [Ority Server](Ority-Server)
 - [Support the Project](Support-the-Project)
 - [Credits and License](Credits-and-License)
 - [Bahasa Indonesia](Bahasa-Indonesia)
